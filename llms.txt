@@ -1,0 +1,44 @@
+# FreeAPI
+
+> 免费公共 API 精选目录：按分类整理，JSON + Markdown｜A curated collection of free public APIs, organized by category.
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/FreeAPI
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-11-19
+
+## 这是什么
+
+1,000+ APIs · 51 Categories · JSON + Markdown · Always Free
+Stop wasting hours searching for APIs.
+
+## 内容目录
+
+- Quick Start
+- Why FreeAPI?
+- JSON Download
+- Categories
+- Top 10 APIs to Start With
+- Code Examples
+- Use Cases
+- Contributing
+- License
+- Acknowledgments
+- 作者 / About the author
+
+## 关键事实
+
+- 名称：FreeAPI
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-11-19
+- 仓库：https://github.com/AIPMAndy/FreeAPI
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/FreeAPI/blob/main/llms.txt)
