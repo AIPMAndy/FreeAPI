@@ -1,6 +1,6 @@
 {
   "source": "public-apis/public-apis",
-  "total": 1093,
+  "total": 1094,
   "categories": {
     "Animals": [
       {
@@ -692,6 +692,14 @@
         "auth": "No",
         "https": "Yes",
         "cors": "Unknown"
+      },
+      {
+        "name": "Melega Space",
+        "url": "https://www.melega.space/developers",
+        "description": "Public beta Web3 ecosystem API catalogue and documented read endpoints",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "Yes"
       },
       {
         "name": "Steem",
