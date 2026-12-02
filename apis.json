@@ -1,6 +1,6 @@
 {
   "source": "public-apis/public-apis",
-  "total": 1093,
+  "total": 1094,
   "categories": {
     "Animals": [
       {
@@ -925,6 +925,14 @@
         "name": "Redash",
         "url": "https://redash.io/help/user-guide/integrations-and-api/api",
         "description": "Access your queries and dashboards on Redash",
+        "auth": "apiKey",
+        "https": "Yes",
+        "cors": "Yes"
+      },
+      {
+        "name": "Sirenic",
+        "url": "https://api.sirenic.eu/en/api",
+        "description": "French and European company data from official registers: search, profiles, filed accounts, sanctions, VAT and IBAN checks",
         "auth": "apiKey",
         "https": "Yes",
         "cors": "Yes"
