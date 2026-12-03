@@ -694,6 +694,14 @@
         "cors": "Unknown"
       },
       {
+        "name": "Melega Space",
+        "url": "https://www.melega.space/developers",
+        "description": "Public beta Web3 ecosystem API catalogue and documented read endpoints",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "Yes"
+      },
+      {
         "name": "Steem",
         "url": "https://developers.steem.io/",
         "description": "Blockchain-based blogging and social media website",

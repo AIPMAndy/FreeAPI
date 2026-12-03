@@ -107,7 +107,7 @@ Each field:
 | 🛡️ | [Anti-Malware](categories/anti-malware.md) | 13 |
 | 🎨 | [Art & Design](categories/art-design.md) | 20 |
 | 🔐 | [Auth & Authorization](categories/authentication-authorization.md) | 6 |
-| ⛓️ | [Blockchain](categories/blockchain.md) | 7 |
+| ⛓️ | [Blockchain](categories/blockchain.md) | 8 |
 | 📚 | [Books](categories/books.md) | 15 |
 | 💼 | [Business](categories/business.md) | 22 |
 | 📅 | [Calendar](categories/calendar.md) | 13 |
