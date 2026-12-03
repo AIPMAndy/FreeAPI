@@ -1,6 +1,6 @@
 {
   "source": "public-apis/public-apis",
-  "total": 1094,
+  "total": 1095,
   "categories": {
     "Animals": [
       {
@@ -5418,6 +5418,14 @@
         "auth": "apiKey",
         "https": "Yes",
         "cors": "Unknown"
+      },
+      {
+        "name": "Giky Model Catalog",
+        "url": "https://gikyapi.com/docs/#section-3",
+        "description": "Read-only JSON catalog of image and video model availability, inputs, and published USD prices",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "No"
       },
       {
         "name": "Imagga",
