@@ -1,6 +1,6 @@
 {
   "source": "public-apis/public-apis",
-  "total": 1094,
+  "total": 1095,
   "categories": {
     "Animals": [
       {
@@ -5418,6 +5418,14 @@
         "auth": "apiKey",
         "https": "Yes",
         "cors": "Unknown"
+      },
+      {
+        "name": "Free LLM API Hub",
+        "url": "https://freellmapihub.com/api/",
+        "description": "Free tiers and trial credits of LLM API providers, each dated and linked to the provider's docs",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "Yes"
       },
       {
         "name": "Imagga",
