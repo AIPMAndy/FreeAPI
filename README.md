@@ -7,7 +7,7 @@
 **1,000+ APIs · 51 Categories · JSON + Markdown · Always Free**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
-[![APIs](https://img.shields.io/badge/APIs-1094-blue.svg?style=for-the-badge)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-1095-blue.svg?style=for-the-badge)](apis.json)
 [![Categories](https://img.shields.io/badge/Categories-51-green.svg?style=for-the-badge)](#-categories)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg?style=for-the-badge)](CONTRIBUTING.md)
 
@@ -114,7 +114,7 @@ Each field:
 | ☁️ | [Cloud Storage](categories/cloud-storage-file-sharing.md) | 17 |
 | 🔄 | [Continuous Integration](categories/continuous-integration.md) | 6 |
 | 🪙 | [Cryptocurrency](categories/cryptocurrency.md) | 51 |
-| 💱 | [Currency Exchange](categories/currency-exchange.md) | 12 |
+| 💱 | [Currency Exchange](categories/currency-exchange.md) | 13 |
 | ✅ | [Data Validation](categories/data-validation.md) | 7 |
 | 👨‍💻 | [Development](categories/development.md) | 72 |
 | 📖 | [Dictionaries](categories/dictionaries.md) | 13 |

@@ -1,6 +1,6 @@
 {
   "source": "public-apis/public-apis",
-  "total": 1094,
+  "total": 1095,
   "categories": {
     "Animals": [
       {
@@ -1754,6 +1754,14 @@
         "auth": "apiKey",
         "https": "Yes",
         "cors": "Unknown"
+      },
+      {
+        "name": "AllRatesToday",
+        "url": "https://allratestoday.com/open-api/",
+        "description": "Daily ECB reference exchange rates for about 30 currencies, any of them as base",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "Yes"
       },
       {
         "name": "Bank of Russia",
