@@ -1,6 +1,6 @@
 {
   "source": "public-apis/public-apis",
-  "total": 1094,
+  "total": 1095,
   "categories": {
     "Animals": [
       {
@@ -5190,6 +5190,14 @@
         "auth": "apiKey",
         "https": "Yes",
         "cors": "Unknown"
+      },
+      {
+        "name": "Health Vietnam",
+        "url": "https://healthvietnam.com/en/ai-agent",
+        "description": "Multilingual evidence-based medical directory, OpenAPI 3.1 search/knowledge-graph API, and 37 stateless clinical calculators",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "Yes"
       },
       {
         "name": "Healthcare.gov",

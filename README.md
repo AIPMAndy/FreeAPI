@@ -7,7 +7,7 @@
 **1,000+ APIs · 51 Categories · JSON + Markdown · Always Free**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
-[![APIs](https://img.shields.io/badge/APIs-1094-blue.svg?style=for-the-badge)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-1095-blue.svg?style=for-the-badge)](apis.json)
 [![Categories](https://img.shields.io/badge/Categories-51-green.svg?style=for-the-badge)](#-categories)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg?style=for-the-badge)](CONTRIBUTING.md)
 
@@ -134,7 +134,7 @@ Each field:
 | 🎲 | [Games & Comics](categories/games-comics.md) | 65 |
 | 📍 | [Geocoding](categories/geocoding.md) | 58 |
 | 🏛️ | [Government](categories/government.md) | 84 |
-| ❤️ | [Health](categories/health.md) | 23 |
+| ❤️ | [Health](categories/health.md) | 24 |
 | 💼 | [Jobs](categories/jobs.md) | 14 |
 | 🤖 | [Machine Learning](categories/machine-learning.md) | 13 |
 | 🎵 | [Music](categories/music.md) | 23 |
