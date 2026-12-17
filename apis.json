@@ -1,6 +1,6 @@
 {
   "source": "public-apis/public-apis",
-  "total": 1094,
+  "total": 1095,
   "categories": {
     "Animals": [
       {
@@ -3912,6 +3912,14 @@
         "auth": "No",
         "https": "Yes",
         "cors": "Unknown"
+      },
+      {
+        "name": "TypeMatchup",
+        "url": "https://www.typematchup.org/openapi.json",
+        "description": "Look up Pokémon by name or type and return their types and generation",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "No"
       },
       {
         "name": "Universalis",
