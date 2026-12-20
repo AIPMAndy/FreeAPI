@@ -1,6 +1,6 @@
 {
   "source": "public-apis/public-apis",
-  "total": 1094,
+  "total": 1095,
   "categories": {
     "Animals": [
       {
@@ -1384,6 +1384,14 @@
         "auth": "apiKey",
         "https": "Yes",
         "cors": "Unknown"
+      },
+      {
+        "name": "Bitpont",
+        "url": "https://www.bitpont.com/help/ai-agents/browse-directional-swap-markets/",
+        "description": "Find swap pairs by network, token address and trade direction",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "Yes"
       },
       {
         "name": "Bittrex",
