@@ -1,6 +1,6 @@
 {
   "source": "public-apis/public-apis",
-  "total": 1095,
+  "total": 1096,
   "categories": {
     "Animals": [
       {
@@ -3026,6 +3026,14 @@
         "auth": "OAuth",
         "https": "Yes",
         "cors": "Unknown"
+      },
+      {
+        "name": "Korea Public Events",
+        "url": "https://maldives7700-commits.github.io/",
+        "description": "Daily-updated list and keyless JSON API of Korean public institution giveaway events, deadlines and guides",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "Yes"
       },
       {
         "name": "SeatGeek",

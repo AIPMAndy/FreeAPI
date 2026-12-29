@@ -7,7 +7,7 @@
 **1,000+ APIs · 51 Categories · JSON + Markdown · Always Free**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
-[![APIs](https://img.shields.io/badge/APIs-1095-blue.svg?style=for-the-badge)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-1096-blue.svg?style=for-the-badge)](apis.json)
 [![Categories](https://img.shields.io/badge/Categories-51-green.svg?style=for-the-badge)](#-categories)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg?style=for-the-badge)](CONTRIBUTING.md)
 
@@ -122,7 +122,7 @@ Each field:
 | 📧 | [Email](categories/email.md) | 14 |
 | 🎮 | [Entertainment](categories/entertainment.md) | 6 |
 | 🌍 | [Environment](categories/environment.md) | 12 |
-| 🎉 | [Events](categories/events.md) | 3 |
+| 🎉 | [Events](categories/events.md) | 4 |
 | 💰 | [Finance](categories/finance.md) | 29 |
 
 </td>
