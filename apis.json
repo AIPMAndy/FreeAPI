@@ -1,6 +1,6 @@
 {
   "source": "public-apis/public-apis",
-  "total": 1094,
+  "total": 1095,
   "categories": {
     "Animals": [
       {
@@ -1656,6 +1656,14 @@
         "auth": "No",
         "https": "Yes",
         "cors": "Unknown"
+      },
+      {
+        "name": "Nano Node RPC",
+        "url": "https://docs.nano.org/commands/rpc-protocol/",
+        "description": "Nano (XNO) account balances, history and blocks; keyless public endpoint at node.somenano.com/proxy",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "Yes"
       },
       {
         "name": "Nexchange",
