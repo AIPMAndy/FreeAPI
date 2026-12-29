@@ -1394,6 +1394,14 @@
         "cors": "Unknown"
       },
       {
+        "name": "Bitpont",
+        "url": "https://www.bitpont.com/help/ai-agents/browse-directional-swap-markets/",
+        "description": "Find swap pairs by network, token address and trade direction",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "Yes"
+      },
+      {
         "name": "Bittrex",
         "url": "https://bittrex.github.io/api/v3",
         "description": "Next Generation Crypto Trading Platform",
