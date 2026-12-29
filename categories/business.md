@@ -1,9 +1,10 @@
 # Business
 
-**22 APIs**
+**23 APIs**
 
 | API | Description | Auth | HTTPS | CORS |
 |:---|:---|:---|:---|:---|
+| [B2B Influencers](https://b2binfluencer.marketing/for-agents/) | Find brands mentioned by creators and distinguish partnerships from other mentions | `No` | Yes | Yes |
 | [Charity Search](http://charityapi.orghunter.com/) | Non-profit charity data | `apiKey` | No | Unknown |
 | [Clearbit Logo](https://clearbit.com/docs#logo-api) | Search for company logos and embed them in your projects | `apiKey` | Yes | Unknown |
 | [Datacircle](https://api.datacircle.dev/v1/openapi.json) | Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website. | `No` | Yes | Yes |

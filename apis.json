@@ -842,6 +842,14 @@
     ],
     "Business": [
       {
+        "name": "B2B Influencers",
+        "url": "https://b2binfluencer.marketing/for-agents/",
+        "description": "Find brands mentioned by creators and distinguish partnerships from other mentions",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "Yes"
+      },
+      {
         "name": "Charity Search",
         "url": "http://charityapi.orghunter.com/",
         "description": "Non-profit charity data",
