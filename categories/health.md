@@ -1,6 +1,6 @@
 # Health
 
-**23 APIs**
+**24 APIs**
 
 | API | Description | Auth | HTTPS | CORS |
 |:---|:---|:---|:---|:---|
@@ -17,6 +17,7 @@
 | [COVID-ID](https://data.covid19.go.id/public/api/prov.json) | Indonesian government Covid data per province | `No` | Yes | Yes |
 | [Dataflow Kit COVID-19](https://covid-19.dataflowkit.com) | COVID-19 live statistics into sites per hour | `No` | Yes | Unknown |
 | [FoodData Central](https://fdc.nal.usda.gov/) | National Nutrient Database for Standard Reference | `apiKey` | Yes | Unknown |
+| [Health Vietnam](https://healthvietnam.com/en/ai-agent) | Multilingual evidence-based medical directory, OpenAPI 3.1 search/knowledge-graph API, and 37 stateless clinical calculators | `No` | Yes | Yes |
 | [Healthcare.gov](https://www.healthcare.gov/developers/) | Educational content about the US Health Insurance Marketplace | `No` | Yes | Unknown |
 | [Humanitarian Data Exchange](https://data.humdata.org/) | Humanitarian Data Exchange (HDX) is open platform for sharing data across crises and organisations | `No` | Yes | Unknown |
 | [Lexigram](https://docs.lexigram.io/) | NLP that extracts mentions of clinical concepts from text, gives access to clinical ontology | `apiKey` | Yes | Unknown |

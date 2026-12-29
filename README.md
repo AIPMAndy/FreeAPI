@@ -134,7 +134,7 @@ Each field:
 | 🎲 | [Games & Comics](categories/games-comics.md) | 66 |
 | 📍 | [Geocoding](categories/geocoding.md) | 58 |
 | 🏛️ | [Government](categories/government.md) | 84 |
-| ❤️ | [Health](categories/health.md) | 23 |
+| ❤️ | [Health](categories/health.md) | 24 |
 | 💼 | [Jobs](categories/jobs.md) | 14 |
 | 🤖 | [Machine Learning](categories/machine-learning.md) | 13 |
 | 🎵 | [Music](categories/music.md) | 23 |
