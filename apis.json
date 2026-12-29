@@ -1,6 +1,6 @@
 {
   "source": "public-apis/public-apis",
-  "total": 1095,
+  "total": 1096,
   "categories": {
     "Animals": [
       {
@@ -7194,6 +7194,14 @@
         "auth": "OAuth",
         "https": "Yes",
         "cors": "Unknown"
+      },
+      {
+        "name": "Shuka Planet AI Subscription Price API",
+        "url": "https://shukaplanet.com/developers/mcp/",
+        "description": "Read-only Chinese market prices for AI subscriptions (ChatGPT Plus, Claude, Gemini); operator also runs a shop whose own Plus listing (¥128) is one unpinned sample",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "Yes"
       }
     ],
     "Social": [
