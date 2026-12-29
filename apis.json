@@ -5460,6 +5460,14 @@
         "cors": "Unknown"
       },
       {
+        "name": "Free LLM API Hub",
+        "url": "https://freellmapihub.com/api/",
+        "description": "Free tiers and trial credits of LLM API providers, each dated and linked to the provider's docs",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "Yes"
+      },
+      {
         "name": "Imagga",
         "url": "https://imagga.com/",
         "description": "Image Recognition Solutions like Tagging, Visual Search, NSFW moderation",
