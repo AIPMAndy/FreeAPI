@@ -131,7 +131,7 @@ Each field:
 | Emoji | Category | Count |
 |:---|:---|:---|
 | 🍔 | [Food & Drink](categories/food-drink.md) | 21 |
-| 🎲 | [Games & Comics](categories/games-comics.md) | 65 |
+| 🎲 | [Games & Comics](categories/games-comics.md) | 66 |
 | 📍 | [Geocoding](categories/geocoding.md) | 58 |
 | 🏛️ | [Government](categories/government.md) | 84 |
 | ❤️ | [Health](categories/health.md) | 23 |

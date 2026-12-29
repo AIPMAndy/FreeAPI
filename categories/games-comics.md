@@ -1,6 +1,6 @@
 # Games & Comics
 
-**65 APIs**
+**66 APIs**
 
 | API | Description | Auth | HTTPS | CORS |
 |:---|:---|:---|:---|:---|
@@ -65,6 +65,7 @@
 | [Scryfall](https://scryfall.com/docs/api) | Magic: The Gathering database | `No` | Yes | Yes |
 | [TCGdex](https://www.tcgdex.net/docs) | Multi languages Pokémon TCG Information | `No` | Yes | Yes |
 | [Tronald Dump](https://www.tronalddump.io/) | The dumbest things Donald Trump has ever said | `No` | Yes | Unknown |
+| [TypeMatchup](https://www.typematchup.org/openapi.json) | Look up Pokémon by name or type and return their types and generation | `No` | Yes | No |
 | [Universalis](https://universalis.app/docs/index.html) | Final Fantasy XIV market board data | `No` | Yes | Yes |
 | [Wargaming.net](https://developers.wargaming.net/) | Wargaming.net info and stats | `apiKey` | Yes | No |
 | [xkcd](https://xkcd.com/json.html) | Retrieve xkcd comics as JSON | `No` | Yes | No |

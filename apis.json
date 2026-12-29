@@ -3938,6 +3938,14 @@
         "cors": "Unknown"
       },
       {
+        "name": "TypeMatchup",
+        "url": "https://www.typematchup.org/openapi.json",
+        "description": "Look up Pokémon by name or type and return their types and generation",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "No"
+      },
+      {
         "name": "Universalis",
         "url": "https://universalis.app/docs/index.html",
         "description": "Final Fantasy XIV market board data",
