@@ -1,6 +1,6 @@
 # Cryptocurrency
 
-**52 APIs**
+**53 APIs**
 
 | API | Description | Auth | HTTPS | CORS |
 |:---|:---|:---|:---|:---|
@@ -37,6 +37,7 @@
 | [CryptoCompare](https://www.cryptocompare.com/api#) | Cryptocurrencies Comparison | `No` | Yes | Unknown |
 | [CryptoMarket](https://api.exchange.cryptomkt.com/) | Cryptocurrencies Trading platform | `apiKey` | Yes | Yes |
 | [Cryptonator](https://www.cryptonator.com/api/) | Cryptocurrencies Exchange Rates | `No` | Yes | Unknown |
+| [DexTrading Story API](https://dextrading.com/developers) | Why a crypto coin is trending, as JSON: theme, reason and news source, in 25 languages (free, register your website and link back) | `No` | Yes | Yes |
 | [dYdX](https://docs.dydx.exchange/) | Decentralized cryptocurrency exchange | `apiKey` | Yes | Unknown |
 | [EXMO](https://documenter.getpostman.com/view/10287440/SzYXWKPi) | Cryptocurrencies exchange based in UK | `apiKey` | Yes | Unknown |
 | [Gemini](https://docs.gemini.com/rest-api/) | Cryptocurrencies Exchange | `No` | Yes | Unknown |
