@@ -1,6 +1,6 @@
 {
   "source": "public-apis/public-apis",
-  "total": 1095,
+  "total": 1096,
   "categories": {
     "Animals": [
       {
@@ -1584,6 +1584,14 @@
         "auth": "No",
         "https": "Yes",
         "cors": "Unknown"
+      },
+      {
+        "name": "DexTrading Story API",
+        "url": "https://dextrading.com/developers",
+        "description": "Why a crypto coin is trending, as JSON: theme, reason and news source, in 25 languages (free, register your website and link back)",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "Yes"
       },
       {
         "name": "dYdX",
