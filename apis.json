@@ -1714,6 +1714,14 @@
         "cors": "Unknown"
       },
       {
+        "name": "Silent.Exchange",
+        "url": "https://silent.exchange/developers?s=l-freeapi",
+        "description": "Crypto swap API for 1,100+ coins and networks, no user accounts, OpenAPI spec included",
+        "auth": "apiKey",
+        "https": "Yes",
+        "cors": "Unknown"
+      },
+      {
         "name": "Solana JSON RPC",
         "url": "https://docs.solana.com/developing/clients/jsonrpc-api",
         "description": "Provides various endpoints to interact with the Solana Blockchain",
