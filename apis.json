@@ -1,6 +1,6 @@
 {
   "source": "public-apis/public-apis",
-  "total": 1095,
+  "total": 1096,
   "categories": {
     "Animals": [
       {
@@ -3045,6 +3045,14 @@
       }
     ],
     "Finance": [
+      {
+        "name": "AI K-Stock Data",
+        "url": "https://aikstockdata.com/en/api",
+        "description": "Keyless JSON/CSV API for Korean stocks: T+1 closing prices, daily history, DART filing times and earnings",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "Yes"
+      },
       {
         "name": "Aletheia",
         "url": "https://aletheiaapi.com/",
