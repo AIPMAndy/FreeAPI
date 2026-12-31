@@ -7,7 +7,7 @@
 **1,000+ APIs · 51 Categories · JSON + Markdown · Always Free**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
-[![APIs](https://img.shields.io/badge/APIs-1095-blue.svg?style=for-the-badge)](apis.json)
+[![APIs](https://img.shields.io/badge/APIs-1096-blue.svg?style=for-the-badge)](apis.json)
 [![Categories](https://img.shields.io/badge/Categories-51-green.svg?style=for-the-badge)](#-categories)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg?style=for-the-badge)](CONTRIBUTING.md)
 
@@ -41,7 +41,7 @@ cat apis.json | python3 -c "import sys,json; d=json.load(sys.stdin); [print(f'{k
 curl https://catfact.ninja/fact
 ```
 
-That's it. You now have access to 1,095 free APIs.
+That's it. You now have access to 1,096 free APIs.
 
 ---
 
@@ -69,7 +69,7 @@ curl -O https://raw.githubusercontent.com/AIPMAndy/FreeAPI/main/apis.json
 
 ```json
 {
-  "total": 1095,
+  "total": 1096,
   "categories": {
     "Category Name": [
       {
@@ -123,7 +123,7 @@ Each field:
 | 🎮 | [Entertainment](categories/entertainment.md) | 6 |
 | 🌍 | [Environment](categories/environment.md) | 12 |
 | 🎉 | [Events](categories/events.md) | 3 |
-| 💰 | [Finance](categories/finance.md) | 29 |
+| 💰 | [Finance](categories/finance.md) | 30 |
 
 </td>
 <td width="50%">
