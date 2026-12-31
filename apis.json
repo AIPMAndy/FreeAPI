@@ -1,6 +1,6 @@
 {
   "source": "public-apis/public-apis",
-  "total": 1095,
+  "total": 1101,
   "categories": {
     "Animals": [
       {
@@ -5349,6 +5349,14 @@
         "name": "GraphQL Jobs",
         "url": "https://graphql.jobs/docs/api/",
         "description": "Jobs with GraphQL",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "Yes"
+      },
+      {
+        "name": "Jobs API",
+        "url": "https://thejobsapi.com/docs#us-preview",
+        "description": "Search a daily sample of 500 US job ads by title, location and remote status",
         "auth": "No",
         "https": "Yes",
         "cors": "Yes"
