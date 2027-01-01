@@ -1,6 +1,6 @@
 {
   "source": "public-apis/public-apis",
-  "total": 1095,
+  "total": 1096,
   "categories": {
     "Animals": [
       {
@@ -3090,6 +3090,14 @@
         "url": "https://boleto.cloud/",
         "description": "A api to generate boletos in Brazil",
         "auth": "apiKey",
+        "https": "Yes",
+        "cors": "Unknown"
+      },
+      {
+        "name": "DeedArc REST API",
+        "url": "https://deedarc.com/rest-api/",
+        "description": "UK bridging finance REST API with public keyless quote, contact and repayment-scenario operations, plus OAuth-protected case workflows",
+        "auth": "OAuth",
         "https": "Yes",
         "cors": "Unknown"
       },
