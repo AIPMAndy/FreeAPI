@@ -1,6 +1,6 @@
 # Finance
 
-**29 APIs**
+**30 APIs**
 
 | API | Description | Auth | HTTPS | CORS |
 |:---|:---|:---|:---|:---|
@@ -10,6 +10,7 @@
 | [Billplz](https://www.billplz.com/api) | Payment platform | `apiKey` | Yes | Unknown |
 | [Binlist](https://binlist.net/) | Public access to a database of IIN/BIN information | `No` | Yes | Unknown |
 | [Boleto.Cloud](https://boleto.cloud/) | A api to generate boletos in Brazil | `apiKey` | Yes | Unknown |
+| [DeedArc REST API](https://deedarc.com/rest-api/) | UK bridging finance REST API with public keyless quote, contact and repayment-scenario operations, plus OAuth-protected case workflows | `OAuth` | Yes | Unknown |
 | [Econdb](https://www.econdb.com/api/) | Global macroeconomic data | `No` | Yes | Yes |
 | [Fed Treasury](https://fiscaldata.treasury.gov/api-documentation/) | U.S. Department of the Treasury Data | `No` | Yes | Unknown |
 | [Finage](https://finage.co.uk) | Finage is a stock, currency, cryptocurrency, indices, and ETFs real-time & historical data provider | `apiKey` | Yes | Unknown |
